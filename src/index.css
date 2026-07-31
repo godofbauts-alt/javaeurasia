@@ -1,0 +1,44 @@
+body{
+  padding: 0;
+  margin: 0;
+  background-color: #060606;
+  background-image: url('./assets/backg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+h1{
+  color: rgb(0, 64, 255);
+  text-align: center;
+}
+input{
+  border:none;
+  margin: 0;
+  padding: 0; 
+  border-radius: 3px;
+  height:30px;
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(12px);
+  font-size: 16px;
+  text-align: center;
+
+}
+#loginwindow{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  gap: 40px;
+  height:300px;
+  width:300px;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);   
+  border-radius: 10px;
+}
+input:focus {
+  outline: none;  
+  border: none;  
+}
